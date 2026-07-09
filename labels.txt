@@ -1,0 +1,46 @@
+Normal
+Diabetic Retinopathy
+Glaucoma
+Cataract
+Age-related Macular Degeneration
+Hypertension
+Pathological Myopia
+Branch Retinal Vein Occlusion
+Central Retinal Vein Occlusion
+Macular Hole
+Epiretinal Membrane
+Retinal Detachment
+Laser Scars
+Retinitis Pigmentosa
+Asteroid Hyalosis
+Vitreous Hemorrhage
+Central Serous Chorioretinopathy
+Choroidal Neovascularization
+Macular Edema
+Drusen
+Myelinated Nerve Fibers
+Optic Disc Edema
+Optic Atrophy
+Optic Disc Pallor
+Optic Disc Cupping
+Optic Disc Drusen
+Peripapillary Atrophy
+Tilted Disc
+Tessellated Fundus
+Retinal Pigment Epithelium Changes
+Macular Scar
+Peripheral Retinal Degeneration
+Vascular Tortuosity
+Retinal Hemorrhage
+Cotton Wool Spots
+Hard Exudates
+Microaneurysms
+Neovascularization
+Fibrous Proliferation
+Tractional Retinal Detachment
+Preretinal Hemorrhage
+Subretinal Hemorrhage
+Vitreous Opacity
+Chorioretinal Atrophy
+Pseudoexfoliation Syndrome
+Other Abnormalities
