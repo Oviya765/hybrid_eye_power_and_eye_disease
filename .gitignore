@@ -1,13 +1,26 @@
 # Dataset
 data/
 
-# Models
+# Large model weights & archives
 *.keras
 *.h5
+*.zip
+
+# Local database, email previews, and secrets
+backend/opticare.db
+backend/mail_outbox/
+.env
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
 
 # Python
 __pycache__/
-*.pyc
-
-# Virtual environment
+*.py[cod]
 venv/
+.venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

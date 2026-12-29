@@ -1,0 +1,20 @@
+{
+  "model_type": "StandardScaler + KNeighborsRegressor",
+  "data_source": "synthetic_demo",
+  "is_synthetic_demo": true,
+  "num_samples": 320,
+  "feature_columns": [
+    "accuracy_large",
+    "accuracy_medium",
+    "accuracy_small",
+    "total_accuracy",
+    "avg_response_sec"
+  ],
+  "best_params": {
+    "knn__metric": "manhattan",
+    "knn__n_neighbors": 11,
+    "knn__weights": "distance"
+  },
+  "cv_mae_diopters": 0.4395,
+  "cv_rmse_diopters": 0.8429
+}
